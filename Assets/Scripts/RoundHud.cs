@@ -1,5 +1,7 @@
 using TMPro;
 using UnityEngine;
+using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 
 public sealed class RoundHud : MonoBehaviour
 {
@@ -12,11 +14,14 @@ public sealed class RoundHud : MonoBehaviour
 
     [SerializeField] private EnemyChaser enemy;
 
+    [SerializeField] private Button retryButton;
+
     private bool roundEnded;
 
     private void OnEnable()
     {
         pickups.CountChanged += UpdateScore;
+        retryButton.onClick.AddListener(Retry);
     }
 
     private void Start()
@@ -27,6 +32,7 @@ public sealed class RoundHud : MonoBehaviour
     private void OnDisable()
     {
         pickups.CountChanged -= UpdateScore;
+        retryButton.onClick.RemoveListener(Retry);
     }
 
     private void UpdateScore(int count)
@@ -39,6 +45,11 @@ public sealed class RoundHud : MonoBehaviour
     public void Lose()
     {
         EndRound(false);
+    }
+
+    private void Retry()
+    {
+        SceneManager.LoadScene(gameObject.scene.name);
     }
 
     private void EndRound(bool won)
