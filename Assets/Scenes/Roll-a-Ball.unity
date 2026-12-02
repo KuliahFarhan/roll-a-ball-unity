@@ -504,6 +504,7 @@ GameObject:
   - component: {fileID: 1779611952}
   - component: {fileID: 1779611951}
   - component: {fileID: 1779611950}
+  - component: {fileID: 1779611953}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -585,6 +586,20 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1779611953
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1779611949}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84d0240fbc368814c8e3aa99b94e51cf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FollowCamera
+  target: {fileID: 1232625679}
+  followFraction: 0.22
 --- !u!1 &2090313090
 GameObject:
   m_ObjectHideFlags: 0
