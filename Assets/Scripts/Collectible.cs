@@ -16,4 +16,12 @@ public sealed class Collectible : MonoBehaviour
         gem.Rotate(Vector3.up, spinSpeed * Time.deltaTime, Space.World);
     }
 
+    public bool TryCollect()
+    {
+        if (!gameObject.activeSelf)
+            return false;
+
+        gameObject.SetActive(false);
+        return true;
+    }
 }
