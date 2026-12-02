@@ -14,6 +14,11 @@ public sealed class EnemyChaser : MonoBehaviour
         agent = GetComponent<NavMeshAgent>();
     }
 
+    private void Start()
+    {
+        agent.enabled = true;
+    }
+
     private void Update()
     {
         if (agent.isOnNavMesh)

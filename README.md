@@ -1,2 +1,19 @@
-# roll-a-ball-unity
-Roll-a-Ball Unity project for the 3D Modeling course.
+# Roll-a-Ball
+
+Game 3D untuk tugas Pemodelan 3D, dibuat dengan Unity 6.3 LTS (`6000.3.23f1`). Kumpulkan 12 collectible sambil menghindari musuh yang mengejar bola.
+
+## Menjalankan project
+
+1. Clone repository dan buka foldernya melalui **Add** di Unity Hub.
+2. Buka scene `Assets/Scenes/Roll-a-Ball.unity`.
+3. Tekan **Play**. Gunakan **WASD** atau **tombol panah** untuk menggerakkan bola.
+
+Setelah menang atau kalah, klik **Ulangi** untuk memulai ronde baru dengan skor nol.
+
+## Build Windows
+
+Buka **File → Build Profiles**, pilih **Windows**, dan pastikan scene `Roll-a-Ball` aktif di **Scene List**. Pilih **Build** dan simpan hasilnya ke `Builds/Windows`. Jalankan `Roll-a-Ball.exe` dari folder output bersama file dan direktori yang dibuat Unity.
+
+## Referensi
+
+- [Unity Learn · 3D Beginner Game: Roll-a-Ball](https://learn.unity.com/project/roll-a-ball)
