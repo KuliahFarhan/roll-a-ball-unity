@@ -10,6 +10,8 @@ public sealed class RoundHud : MonoBehaviour
     [SerializeField] private TMP_Text resultTitle;
     [SerializeField] private TMP_Text resultDetail;
 
+    [SerializeField] private EnemyChaser enemy;
+
     private bool roundEnded;
 
     private void OnEnable()
@@ -31,18 +33,24 @@ public sealed class RoundHud : MonoBehaviour
     {
         scoreLabel.text = $"Koleksi {count} / {pickups.Total}";
         if (pickups.Total > 0 && count == pickups.Total)
-            EndRound();
+            EndRound(true);
     }
 
-    private void EndRound()
+    public void Lose()
+    {
+        EndRound(false);
+    }
+
+    private void EndRound(bool won)
     {
         if (roundEnded)
             return;
 
         roundEnded = true;
         movement.Stop();
-        resultTitle.text = "Menang!";
-        resultDetail.text = "Semua collectible terkumpul.";
+        enemy.Stop();
+        resultTitle.text = won ? "Menang!" : "Kalah!";
+        resultDetail.text = won ? "Semua collectible terkumpul." : "Bola tertangkap musuh.";
         resultCard.SetActive(true);
     }
 }
