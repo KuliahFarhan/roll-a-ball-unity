@@ -1,6 +1,6 @@
 # Roll-a-Ball
 
-Game 3D untuk tugas Pemodelan 3D, dibuat dengan Unity 6.3 LTS (`6000.3.23f1`). Kendalikan hamster dalam kapsul bulat dan kumpulkan 12 koin Rp sambil menghindari musuh yang mengejar bola. Gunakan dua ramp untuk mencapai koin di jalur terangkat dan manfaatkan tembok serta balok untuk memutar dari kejaran musuh.
+Game 3D untuk tugas Pemodelan 3D, dibuat dengan Unity 6.3 LTS (`6000.3.23f1`). Kendalikan bola dan kumpulkan 12 koin Rp sambil menghindari musuh yang mengejar bola. Gunakan dua ramp untuk mencapai koin di jalur terangkat dan manfaatkan tembok serta balok untuk memutar dari kejaran musuh.
 
 ## Menjalankan project
 

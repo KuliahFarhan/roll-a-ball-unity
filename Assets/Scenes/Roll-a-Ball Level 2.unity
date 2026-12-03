@@ -6233,7 +6233,7 @@ MeshRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1232625675}
-  m_Enabled: 0
+  m_Enabled: 1
   m_CastShadows: 1
   m_ReceiveShadows: 1
   m_DynamicOccludee: 1
@@ -6316,8 +6316,7 @@ Transform:
   m_LocalPosition: {x: 0, y: 0.55, z: -7.4}
   m_LocalScale: {x: 1.1, y: 1.1, z: 1.1}
   m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 1557121918}
+  m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1232625680
@@ -7993,68 +7992,6 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 8526024617999228323, guid: bbaf6b7781848854f8310c85e17a14b0, type: 3}
   m_PrefabInstance: {fileID: 1551612438}
-  m_PrefabAsset: {fileID: 0}
---- !u!1001 &1557121917
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 1232625679}
-    m_Modifications:
-    - target: {fileID: 1762966203144390256, guid: bab1823cec18840478babd6a0d69d675, type: 3}
-      propertyPath: m_Name
-      value: Hamster Capsule
-      objectReference: {fileID: 0}
-    - target: {fileID: 7752782324340500136, guid: bab1823cec18840478babd6a0d69d675, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7752782324340500136, guid: bab1823cec18840478babd6a0d69d675, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7752782324340500136, guid: bab1823cec18840478babd6a0d69d675, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7752782324340500136, guid: bab1823cec18840478babd6a0d69d675, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 7752782324340500136, guid: bab1823cec18840478babd6a0d69d675, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7752782324340500136, guid: bab1823cec18840478babd6a0d69d675, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7752782324340500136, guid: bab1823cec18840478babd6a0d69d675, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7752782324340500136, guid: bab1823cec18840478babd6a0d69d675, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7752782324340500136, guid: bab1823cec18840478babd6a0d69d675, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7752782324340500136, guid: bab1823cec18840478babd6a0d69d675, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: bab1823cec18840478babd6a0d69d675, type: 3}
---- !u!4 &1557121918 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 7752782324340500136, guid: bab1823cec18840478babd6a0d69d675, type: 3}
-  m_PrefabInstance: {fileID: 1557121917}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &1578496079
 GameObject:
