@@ -1,6 +1,6 @@
 # Roll-a-Ball
 
-Game 3D untuk tugas Pemodelan 3D, dibuat dengan Unity 6.3 LTS (`6000.3.23f1`). Kumpulkan 12 collectible sambil menghindari musuh yang mengejar bola.
+Game 3D untuk tugas Pemodelan 3D, dibuat dengan Unity 6.3 LTS (`6000.3.23f1`). Kumpulkan 12 collectible sambil menghindari musuh yang mengejar bola. Gunakan dua ramp untuk mencapai collectible di jalur terangkat dan manfaatkan tembok serta balok untuk memutar dari kejaran musuh.
 
 ## Menjalankan project
 
