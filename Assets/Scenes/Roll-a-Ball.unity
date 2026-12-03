@@ -1014,8 +1014,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Size: {x: 1, y: 3.8888886, z: 1}
+  m_Center: {x: 0, y: 1.4444443, z: 0}
 --- !u!33 &369005927
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -1443,8 +1443,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Size: {x: 1, y: 3.8888886, z: 1}
+  m_Center: {x: 0, y: 1.4444443, z: 0}
 --- !u!33 &425983589
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -3538,7 +3538,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 25, y: 24}
-  m_SizeDelta: {x: 294, y: 46}
+  m_SizeDelta: {x: 558, y: 46}
   m_Pivot: {x: 0, y: 0}
 --- !u!114 &798588530
 MonoBehaviour:
@@ -5472,6 +5472,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
   acceleration: 13
   maxSpeed: 6
+  sprintAcceleration: 22
+  sprintSpeed: 9.5
+  jumpSpeed: 6.65
+  jumpSurfaceLayers:
+    serializedVersion: 2
+    m_Bits: 64
 --- !u!114 &1232625681
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6151,8 +6157,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Size: {x: 1, y: 3.8888886, z: 1}
+  m_Center: {x: 0, y: 1.4444443, z: 0}
 --- !u!33 &1313472434
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -6559,7 +6565,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 17, y: 4}
-  m_SizeDelta: {x: 260, y: 37}
+  m_SizeDelta: {x: 525, y: 37}
   m_Pivot: {x: 0, y: 0}
 --- !u!114 &1400461512
 MonoBehaviour:
@@ -6581,7 +6587,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: WASD / tombol panah
+  m_text: WASD / tombol panah   |   Shift untuk sprint   |   Spasi untuk lompat
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -8823,8 +8829,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Size: {x: 1, y: 3.8888886, z: 1}
+  m_Center: {x: 0, y: 1.4444443, z: 0}
 --- !u!33 &2013999148
 MeshFilter:
   m_ObjectHideFlags: 0

@@ -6,7 +6,7 @@ Game 3D untuk tugas Pemodelan 3D, dibuat dengan Unity 6.3 LTS (`6000.3.23f1`). K
 
 1. Clone repository dan buka foldernya melalui **Add** di Unity Hub.
 2. Buka scene `Assets/Scenes/Roll-a-Ball.unity`.
-3. Tekan **Play**. Gunakan **WASD** atau **tombol panah** untuk menggerakkan bola.
+3. Tekan **Play**. Gunakan **WASD** atau **tombol panah** untuk menggerakkan bola. Tahan **Shift** untuk sprint dan tekan **Spasi** untuk melompat saat bola menapak lantai atau ramp.
 
 Setelah menang atau kalah, klik **Ulangi** untuk memulai ronde baru dengan skor nol.
 
