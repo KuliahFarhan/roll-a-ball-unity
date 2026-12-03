@@ -8,6 +8,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Roll-a-Ball.unity
     guid: 1291de3ffae87034c8b949f4e6dfe7f0
+  - enabled: 1
+    path: Assets/Scenes/Roll-a-Ball Level 2.unity
+    guid: a1dafcd1db19ec541b5697c3838d8bca
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0
