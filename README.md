@@ -1,6 +1,6 @@
 # Roll-a-Ball
 
-Game 3D untuk tugas Pemodelan 3D, dibuat dengan Unity 6.3 LTS (`6000.3.23f1`). Kumpulkan 12 collectible sambil menghindari musuh yang mengejar bola. Gunakan dua ramp untuk mencapai collectible di jalur terangkat dan manfaatkan tembok serta balok untuk memutar dari kejaran musuh.
+Game 3D untuk tugas Pemodelan 3D, dibuat dengan Unity 6.3 LTS (`6000.3.23f1`). Kendalikan hamster dalam kapsul bulat dan kumpulkan 12 koin Rp sambil menghindari musuh yang mengejar bola. Gunakan dua ramp untuk mencapai koin di jalur terangkat dan manfaatkan tembok serta balok untuk memutar dari kejaran musuh.
 
 ## Menjalankan project
 
@@ -15,7 +15,7 @@ Game 3D untuk tugas Pemodelan 3D, dibuat dengan Unity 6.3 LTS (`6000.3.23f1`). K
 | 1 | 60 detik | 1 |
 | 2 | 40 detik | 3 |
 
-Kumpulkan semua 12 item sebelum waktu habis. Setelah menang di Level 1, klik **Level Berikutnya**. Tekan **R** atau klik **Reset** untuk mengulang level aktif dengan waktu dan skor awal.
+Kumpulkan semua 12 koin sebelum waktu habis. Setelah menang di Level 1, klik **Level Berikutnya**. Tekan **R** atau klik **Reset** untuk mengulang level aktif dengan waktu dan skor awal.
 
 ## Build Windows
 

@@ -53,7 +53,7 @@ public sealed class RoundHud : MonoBehaviour
         secondsRemaining = Mathf.Max(0f, secondsRemaining - Time.deltaTime);
         UpdateTimer();
         if (secondsRemaining <= 0f)
-            EndRound("Waktu habis!", "Kumpulkan semua item sebelum waktu habis.");
+            EndRound("Waktu habis!", "Kumpulkan semua koin sebelum waktu habis.");
     }
 
     private void OnDisable()
@@ -86,9 +86,9 @@ public sealed class RoundHud : MonoBehaviour
         if (roundEnded || changingScene)
             return;
 
-        scoreLabel.text = $"Koleksi {count} / {pickups.Total}";
+        scoreLabel.text = $"Koin {count} / {pickups.Total}";
         if (pickups.Total > 0 && count == pickups.Total)
-            EndRound("Menang!", "Semua collectible terkumpul.", true);
+            EndRound("Menang!", "Semua koin terkumpul.", true);
     }
 
     public void Lose()
